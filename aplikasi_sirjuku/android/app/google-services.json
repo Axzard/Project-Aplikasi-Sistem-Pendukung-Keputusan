@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620419709335",
+    "project_id": "aplikasi-sirjuku-51e46",
+    "storage_bucket": "aplikasi-sirjuku-51e46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620419709335:android:4e82dda26d89d42fecacd2",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_sirjuku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs7olB9IIK_QtH_8R_FbpAihp2qO-7NCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
